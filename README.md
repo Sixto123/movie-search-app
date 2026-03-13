@@ -17,3 +17,7 @@ Aplicación web que permite buscar películas y mostrar información básica com
 - HTML
 - CSS
 - JavaScript
+
+## Demo
+
+https://sixto123.github.io/movie-search-app/
